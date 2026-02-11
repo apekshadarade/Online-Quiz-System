@@ -1,0 +1,7 @@
+node_modules
+.env
+.DS_Store
+*.sql
+import-cloud.js
+export-dbs.js
+student-management-system/
